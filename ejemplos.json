@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "nombre": "Admisión y Becas de Excelencia",
+    "descripcion_breve": "Asignación de becas completas a estudiantes con perfiles diversos.",
+    "contexto_inicial": "Comité de evaluación final para la beca STEM de la Universidad Tecnológica. El presupuesto se ha reducido este año.",
+    "decision_a_tomar": "Seleccionar a 1 estudiante de 3 finalistas para otorgar la única beca del 100% disponible, o dividirla en dos del 50%.",
+    "datos_disponibles": "Expedientes académicos, nivel de renta familiar, cartas de recomendación y resultados de entrevistas de los candidatos.",
+    "restricciones": "El presupuesto máximo es de 12.000€. Se debe cumplir con el objetivo institucional de fomento de diversidad.",
+    "metricas_volumen": "1 beca disponible, 3 finalistas técnicos, 500+ solicitudes descartadas.",
+    "riesgo_principal": "Sesgos inconscientes en la evaluación que puedan provocar una decisión injusta o polémica."
+  },
+  {
+    "id": "2",
+    "nombre": "Saturación de Tickets de Soporte TI",
+    "descripcion_breve": "Resolución del cuello de botella generado por problemas de acceso básicos.",
+    "contexto_inicial": "El equipo de Helpdesk está desbordado por tareas repetitivas, afectando a la productividad de otros departamentos críticos.",
+    "decision_a_tomar": "Implementar un portal de auto-servicio con IA para accesos o contratar más personal externo de nivel 1.",
+    "datos_disponibles": "Tiempos medios de resolución, categorización de incidencias, salarios del personal TI, coste de licencias SaaS.",
+    "restricciones": "Presupuesto máximo anual de 15.000€ y prohibición de realizar contrataciones indefinidas.",
+    "metricas_volumen": "2.000 tickets mensuales, 45% corresponden a reseteo de contraseñas, SLA actual incumplido en un 30%.",
+    "riesgo_principal": "Brecha de seguridad si la automatización del reseteo de contraseñas no verifica correctamente la identidad."
+  },
+  {
+    "id": "3",
+    "nombre": "Gestión de Fraude en Devoluciones",
+    "descripcion_breve": "Detección de patrones fraudulentos en devoluciones de productos de alto valor.",
+    "contexto_inicial": "Aumento alarmante de devoluciones de cajas vacías o productos manipulados en el último trimestre en la tienda online.",
+    "decision_a_tomar": "Endurecer la política de devoluciones general o implementar inspecciones manuales estrictas solo para perfiles de alto riesgo.",
+    "datos_disponibles": "Historial de compras por usuario, peso de los paquetes enviados vs. recibidos en logística, tasa de contracargos.",
+    "restricciones": "Obligación legal de aceptar devoluciones en 14 días. El reembolso no debe demorar más de 7 días.",
+    "metricas_volumen": "5.000 devoluciones mensuales, aumento del 15% en mermas, coste de inspección de 5€ por paquete.",
+    "riesgo_principal": "Bloquear o penalizar injustamente a clientes legítimos, provocando una crisis de reputación en redes sociales."
+  },
+  {
+    "id": "4",
+    "nombre": "Implementación de Asistente Documental",
+    "descripcion_breve": "Adopción de IA para reducir el tiempo de búsqueda de información interna.",
+    "contexto_inicial": "Los empleados pierden horas buscando normativas y políticas dispersas en una intranet obsoleta.",
+    "decision_a_tomar": "Desarrollar un chatbot LLM interno entrenado con datos de la empresa o centralizar los documentos en un sistema de gestión documental tradicional.",
+    "datos_disponibles": "Encuestas de satisfacción interna, horas estimadas perdidas por empleado, presupuestos de proveedores cloud.",
+    "restricciones": "Los documentos contienen datos confidenciales y no pueden procesarse utilizando APIs públicas o modelos abiertos.",
+    "metricas_volumen": "2.500 empleados, 10.000 documentos indexados, ahorro esperado de 3 horas por empleado al mes.",
+    "riesgo_principal": "Alucinaciones de la IA que resulten en asesoramiento interno incorrecto sobre normativas legales o beneficios."
+  }
+]

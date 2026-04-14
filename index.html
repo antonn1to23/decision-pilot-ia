@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decision Pilot IA</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="prompts.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Decision Pilot IA</h1>
+        <p>Estructura decisiones complejas guiando a la Inteligencia Artificial con el contexto y los parámetros adecuados. Selecciona un escenario, completa los datos y genera tu prompt optimizado.</p>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <label for="caso-selector">Selecciona el caso de estudio:</label>
+            <select id="caso-selector">
+                <option value="" disabled selected>-- Elige un caso de estudio --</option>
+                <option value="1">1. Admisión y becas universitarias</option>
+                <option value="2">2. Tickets internos de soporte TI</option>
+                <option value="3">3. Devoluciones y fraude en e-commerce</option>
+                <option value="4">4. Asistente interno de documentación corporativa</option>
+            </select>
+
+            <label for="contexto">Contexto de la situación:</label>
+            <textarea id="contexto" rows="2" placeholder="Ej: Somos un comité evaluando solicitudes de ingreso..."></textarea>
+
+            <label for="decision">Decisión a tomar:</label>
+            <textarea id="decision" rows="2" placeholder="Ej: Determinar si el candidato es apto para la beca de excelencia..."></textarea>
+
+            <label for="datos">Datos disponibles:</label>
+            <textarea id="datos" rows="2" placeholder="Ej: Historial académico, carta de motivación, referencias..."></textarea>
+
+            <label for="restricciones">Restricciones o criterios clave:</label>
+            <textarea id="restricciones" rows="2" placeholder="Ej: Solo podemos otorgar becas a estudiantes con nota mayor a 9.0..."></textarea>
+
+            <label for="metricas">Métricas o Volumen básico:</label>
+            <textarea id="metricas" rows="2" placeholder="Ej: 500 solicitudes mensuales, 1 sola beca disponible..."></textarea>
+
+            <label for="riesgos">Advertencia de riesgo principal:</label>
+            <textarea id="riesgos" rows="2" placeholder="Ej: Posibles sesgos inconscientes al evaluar..."></textarea>
+            
+            <div class="button-group">
+                <button id="btn-generar" type="button" class="btn-primario">Generar Prompt Final</button>
+                <button id="btn-limpiar" type="button" class="btn-secundario">Limpiar campos</button>
+            </div>
+        </section>
+
+        <section class="output-section">
+            <label for="prompt-resultado">Prompt Generado (Copia y pega en ChatGPT, Gemini o Claude):</label>
+            <textarea id="prompt-resultado" rows="8" readonly placeholder="Tu prompt estructurado aparecerá aquí..."></textarea>
+            
+            <button id="btn-copiar" type="button" class="btn-secundario">Copiar al portapapeles</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por: <strong>[Nombre del Equipo / Autores]</strong></p>
+        <p><a href="#" target="_blank" rel="noopener noreferrer">Ver repositorio en GitHub</a></p>
+    </footer>
+
+</body>
+</html>
